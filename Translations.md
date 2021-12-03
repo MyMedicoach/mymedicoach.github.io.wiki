@@ -9,7 +9,7 @@ If during translation you notice you need access to a given variable to properly
 
 The translation file itself is private and located here: https://docs.google.com/spreadsheets/d/1P8Nv3eFLWv9c8o6xYnrQXmj3COtm19WaiPOr1lMxwP8/
 
-## Elements to be careful about
+## Final dots
 
 Be careful about when you add a final dot.  
 We typically do not include a final dot if:
@@ -19,3 +19,9 @@ We typically do not include a final dot if:
 - It's a value in a select / dropdown.
 
 You can typically simply match the English translation. If you think we forgot to put a final dot in the English translation, feel free to tell us :)
+
+## Capitalization
+
+Some sentences start with a Capital, others do not. There is a reason behind it but there is no exact rule we can give you for when to do which.
+
+Your best course of action is to follow what the English translation is doing, unless the word in question is always capitalized.
