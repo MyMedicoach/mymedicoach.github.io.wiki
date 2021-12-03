@@ -1,5 +1,5 @@
 MyMedicoach is localized using the ICU message format.  
-We recommend getting familiar with the format before translating: https://formatjs.io/docs/core-concepts/icu-syntax
+We recommend getting familiar with the format before translating: https://formatjs.io/docs/core-concepts/icu-syntax + https://format-message.github.io/icu-message-format-for-translators/index.html
 
 When translating text that includes variables, you can see what your syntax would produce by testing it here: https://format-message.github.io/icu-message-format-for-translators/editor.html
 
