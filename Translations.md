@@ -28,7 +28,7 @@ Your best course of action is to follow what the English translation is doing, u
 
 ## Variable Capitalization
 
-Variables are case-sensitive. eg. {br} must stay exactly {br} and cannot be capitalized to {Br}. This only applies to variables.
+Variables are case-sensitive. eg. `{br}` must stay exactly `{br}` and cannot be capitalized to `{Br}`. This only applies to variables.
 
 ## Common variables
 
