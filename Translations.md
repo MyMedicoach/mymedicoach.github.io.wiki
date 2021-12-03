@@ -20,6 +20,11 @@ We typically do not include a final dot if:
 
 You can typically simply match the English translation. If you think we forgot to put a final dot in the English translation, feel free to tell us :)
 
+## Characters
+
+- Make sure to use non-breaking spaces instead of regular spaces when text elements should not be separated.
+- Use `…` instead of `...` when you mean to use an ellipsis 
+
 ## Sentence Capitalization
 
 Some sentences start with a Capital, others do not. There is a reason behind it but there is no exact rule we can give you for when to do which.
