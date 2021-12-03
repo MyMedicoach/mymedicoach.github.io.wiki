@@ -20,11 +20,15 @@ We typically do not include a final dot if:
 
 You can typically simply match the English translation. If you think we forgot to put a final dot in the English translation, feel free to tell us :)
 
-## Capitalization
+## Sentence Capitalization
 
 Some sentences start with a Capital, others do not. There is a reason behind it but there is no exact rule we can give you for when to do which.
 
 Your best course of action is to follow what the English translation is doing, unless the word in question is always capitalized.
+
+## Variable Capitalization
+
+Variables are case-sensitive. eg. {br} must stay exactly {br} and cannot be capitalized to {Br}. This only applies to variables.
 
 ## Common variables
 
