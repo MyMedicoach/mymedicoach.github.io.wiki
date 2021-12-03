@@ -8,3 +8,14 @@ Only variables that are used in the english or french translation, or that are l
 If during translation you notice you need access to a given variable to properly translate (eg. to add a plural rule), reach out to us about it and we'll see about adding it.
 
 The translation file itself is private and located here: https://docs.google.com/spreadsheets/d/1P8Nv3eFLWv9c8o6xYnrQXmj3COtm19WaiPOr1lMxwP8/
+
+## Elements to be careful about
+
+Be careful about when you add a final dot.  
+We typically do not include a final dot if:
+
+- It's the text on a button.
+- It's the label of an input/field.
+- It's a value in a select / dropdown.
+
+You can typically simply match the English translation. If you think we forgot to put a final dot in the English translation, feel free to tell us :)
