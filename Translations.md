@@ -25,3 +25,7 @@ You can typically simply match the English translation. If you think we forgot t
 Some sentences start with a Capital, others do not. There is a reason behind it but there is no exact rule we can give you for when to do which.
 
 Your best course of action is to follow what the English translation is doing, unless the word in question is always capitalized.
+
+## Common variables
+
+- `br`: when a variable like this is available, it always means "insert a new line". Note that it is not always available.
