@@ -45,6 +45,7 @@ We use these for styling a part of the message differently. Some commonly used t
 
 - `<b>`, `<strong>` to make part of the message bold
 - `<em>` to make part of the text italic
+- `<p>` defines a paragraph
 
 The closing tag (eg. `</b>`) must always come after an opening tag (eg. `<b>`).
 
