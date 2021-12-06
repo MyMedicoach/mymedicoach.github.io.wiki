@@ -1,7 +1,7 @@
 MyMedicoach is localized using the ICU message format.  
 We recommend getting familiar with the format before translating: https://formatjs.io/docs/core-concepts/icu-syntax + https://format-message.github.io/icu-message-format-for-translators/index.html
 
-When translating text that includes variables, you can see what your syntax would produce by testing it here: https://format-message.github.io/icu-message-format-for-translators/editor.html
+**it is very important that you take the time to test whether your message gives the proper result when you use variables.** Test it here: https://format-message.github.io/icu-message-format-for-translators/editor.html
 
 Only variables that are used in the english or french translation, or that are listed in the description for that message, actually exist. Any other variable will cause the translation to fail.
 
@@ -38,3 +38,15 @@ Variables are case-sensitive. eg. `{br}` must stay exactly `{br}` and cannot be 
 ## Common variables
 
 - `br`: when a variable like this is available, it always means "insert a new line". Note that it is not always available.
+
+## XML / HTML tags (`<b></b>`)
+
+We use these for styling a part of the message differently. Some commonly used tags include:
+
+- `<b>`, `<strong>` to make part of the message bold
+- `<em>` to make part of the text italic
+
+The closing tag (eg. `</b>`) must always come after an opening tag (eg. `<b>`).
+
+Just like variables, they should not be translated or their capitalization changed.  
+Just like variables, only use them if the description says they exist, or the English or French translations use them.
